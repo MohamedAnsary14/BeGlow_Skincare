@@ -1,0 +1,255 @@
+/* Color Palette & Variables - K-Beauty Aesthetic */
+:root {
+    --sage-primary: #5A8271;
+    --sage-dark: #456658;
+    --sage-soft: #EBF2EE;
+    --cream-bg: #FAF9F6;
+    --blush-soft: #F6EAE8;
+    --blush-dark: #B56E66;
+    --text-main: #222624;
+}
+
+/* Base Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    color: var(--text-main);
+    background-color: var(--cream-bg);
+    overflow-x: hidden;
+}
+
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.max-w-600 {
+    max-width: 600px;
+}
+
+/* Custom Theme Colors */
+.bg-cream {
+    background-color: var(--cream-bg) !important;
+}
+
+.bg-sage {
+    background-color: var(--sage-primary) !important;
+}
+
+.bg-soft-sage {
+    background-color: var(--sage-soft) !important;
+}
+
+.bg-soft-blush {
+    background-color: var(--blush-soft) !important;
+}
+
+.text-sage {
+    color: var(--sage-primary) !important;
+}
+
+.text-blush-dark {
+    color: var(--blush-dark) !important;
+}
+
+.border-sage {
+    border-color: var(--sage-primary) !important;
+}
+
+/* Custom Buttons */
+.btn-sage {
+    background-color: var(--sage-primary);
+    border-color: var(--sage-primary);
+    color: #ffffff;
+    transition: all 0.25s ease;
+}
+
+.btn-sage:hover,
+.btn-sage:focus {
+    background-color: var(--sage-dark);
+    border-color: var(--sage-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-sage {
+    border: 2px solid var(--sage-primary);
+    color: var(--sage-primary);
+    background-color: transparent;
+    transition: all 0.25s ease;
+}
+
+.btn-outline-sage:hover,
+.btn-outline-sage:focus {
+    background-color: var(--sage-primary);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Navbar */
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    background-color: var(--sage-primary);
+    color: #ffffff;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.brand-name {
+    font-weight: 800;
+    font-size: 1.45rem;
+    color: var(--text-main);
+    letter-spacing: -0.5px;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: #4A524E;
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--sage-primary);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #FAF9F6 0%, #F2F7F4 60%, #F8EFED 100%);
+}
+
+.hero-image-wrapper {
+    max-width: 480px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.hero-blob {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--sage-soft);
+    border-radius: 1.5rem;
+    z-index: 0;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Product Cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.product-img-box {
+    height: 220px;
+    overflow: hidden;
+}
+
+.product-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-img-box img {
+    transform: scale(1.05);
+}
+
+/* Features & Steps */
+.feature-icon {
+    width: 60px;
+    height: 60px;
+}
+
+.step-num {
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* FAQ Accordion */
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--sage-soft);
+    color: var(--sage-dark);
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+
+/* Order Form */
+.form-control:focus,
+.form-select:focus {
+    background-color: #ffffff !important;
+    border-color: var(--sage-primary);
+    box-shadow: 0 0 0 0.2rem rgba(90, 130, 113, 0.2);
+}
+
+/* Highlight animation when selecting a product */
+@keyframes pulseHighlight {
+    0% {
+        box-shadow: 0 0 0 0 rgba(90, 130, 113, 0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(90, 130, 113, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(90, 130, 113, 0);
+    }
+}
+
+.highlight-form {
+    animation: pulseHighlight 1.2s ease-out;
+}
+
+/* Modal Success Icon */
+.success-icon-circle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767.98px) {
+    .hero-img {
+        height: 300px;
+    }
+    .hero-blob {
+        display: none;
+    }
+    .product-img-box {
+        height: 200px;
+    }
+}

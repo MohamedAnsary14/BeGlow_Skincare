@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeGlow | منتجات العناية بالبشرة الكورية الأصلية</title>
+    <meta name="description" content="منتجات عناية بالبشرة كورية أصلية 100% تناسب الاستخدام اليومي مع شحن لجميع محافظات مصر والدفع عند الاستلام.">
+    <link rel="icon" type="image/png" href="Logo.jpeg">
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5.3 RTL CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+               <img src="Logo.jpeg" alt="BeGlow Logo" height="40">
+                <span class="brand-name">BeGlow</span>
+                <span class="badge rounded-pill bg-soft-sage text-sage fs-7 fw-normal d-none d-sm-inline-block">Korean Skincare</span>
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="تبديل القائمة">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">المنتجات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-us">ليه تختاري BeGlow؟</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">الأسئلة الشائعة</a>
+                    </li>
+                </ul>
+                <div class="d-flex mt-2 mt-lg-0">
+                    <a href="#order-form" class="btn btn-sage rounded-pill px-4 fw-bold w-100 w-lg-auto">
+                        <i class="bi bi-bag-heart ms-1"></i> اطلبي الآن
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section py-5">
+        <div class="container py-lg-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6 text-center text-lg-end order-2 order-lg-1">
+                    <div class="d-inline-flex align-items-center gap-2 bg-white px-3 py-2 rounded-pill shadow-sm mb-3">
+                        <span class="badge bg-sage rounded-pill">أصلي 100%</span>
+                        <span class="small fw-semibold text-muted">توصيل سريع لجميع محافظات مصر</span>
+                    </div>
+                    <h1 class="display-5 fw-extrabold text-dark mb-3 lh-base">
+                        اكتشفي سر نضارة البشرة الكورية مع <span class="text-sage">BeGlow</span>
+                    </h1>
+                    <p class="lead text-muted mb-4 fs-6 fs-md-5">
+                        روتين عناية يومي بسيط بتركيبات كورية أصلية لطيفة على بشرتك، ترطب بعمق وتقوي حاجز البشرة من غير خطوات معقدة.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#products" class="btn btn-sage btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm">
+                            استعرضي المنتجات والأسعار <i class="bi bi-arrow-down-short fs-4 align-middle"></i>
+                        </a>
+                        <a href="#order-form" class="btn btn-outline-sage btn-lg rounded-pill px-4 py-3 fw-bold">
+                            اطلبي الباكدج الكاملة
+                        </a>
+                    </div>
+                    <div class="row g-3 mt-4 pt-2 text-center text-lg-end">
+                        <div class="col-4">
+                            <div class="fw-bold text-dark fs-5">100%</div>
+                            <div class="small text-muted">منتجات أصلية</div>
+                        </div>
+                        <div class="col-4 border-end border-start">
+                            <div class="fw-bold text-dark fs-5">كاش</div>
+                            <div class="small text-muted">دفع عند الاستلام</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="fw-bold text-dark fs-5">24-72 س</div>
+                            <div class="small text-muted">شحن لكل مصر</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="hero-image-wrapper position-relative mx-auto">
+                        <div class="hero-blob"></div>
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="منتجات BeGlow للعناية بالبشرة الكورية" class="img-fluid rounded-4 shadow-lg position-relative z-1 hero-img">
+                        <div class="floating-card bg-white p-3 rounded-4 shadow position-absolute bottom-0 start-0 m-3 z-2 d-flex align-items-center gap-3">
+                            <div class="icon-circle bg-soft-blush text-blush">
+                                <i class="bi bi-stars fs-4"></i>
+                            </div>
+                            <div class="text-end">
+                                <div class="fw-bold small text-dark">روتين 3 خطوات فقط</div>
+                                <div class="text-muted" style="font-size: 0.78rem;">تنظيف • ترطيب عميق • حماية</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-600 mx-auto mb-5">
+                <span class="text-sage fw-bold small text-uppercase tracking-wide">مجموعتنا المختارة</span>
+                <h2 class="fw-extrabold text-dark mt-1 mb-2">المنتجات الأساسية والأسعار</h2>
+                <p class="text-muted">اختاري المنتج المناسب لبشرتك أو وفّري مع الباكدج الكاملة، واضغطي "اطلبي الآن" لتعبئة طلبك فوراً.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="product-img-box position-relative bg-cream">
+                            <span class="badge bg-white text-dark shadow-sm position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">150 مل</span>
+                            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="غسول cosryx salicylic acid للوجه">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="small text-sage fw-semibold mb-1">الخطوة 1: تنظيف عميق</div>
+                            <h3 class="h5 fw-bold text-dark mb-2">غسول COSRX Salicylic Acid للوجه</h3>
+                            <p class="card-text text-muted small flex-grow-1">
+                                ينظف البشرة والمسام بعمق ويزيل الدهون الزائدة بلطف دون جفاف، مثالي للبشرة المختلطة والدهنية.
+                            </p>
+                            <div class="price-tag my-3 pt-2 border-top d-flex align-items-baseline justify-content-between">
+                                <span class="text-muted small">السعر:</span>
+                                <span class="fs-4 fw-extrabold text-dark">850 <small class="fs-6 fw-normal">ج.م</small></span>
+                            </div>
+                            <button type="button" class="btn btn-outline-sage w-100 rounded-pill py-2 fw-bold order-btn" data-product="غسول COSRX Salicylic Acid (150 مل) - 850 جنيه">
+                                اطلبي الآن <i class="bi bi-cart-plus ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="product-img-box position-relative bg-cream">
+                            <span class="badge bg-white text-dark shadow-sm position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">30 مل</span>
+                            <img src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="سيروم cosryx advanced snail الإشراقة">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="small text-sage fw-semibold mb-1">الخطوة 2: إشراقة ومرونة</div>
+                            <h3 class="h5 fw-bold text-dark mb-2">سيروم COSRX Advanced Snail الإشراقة</h3>
+                            <p class="card-text text-muted small flex-grow-1">
+                                يرطب البشرة بعمق، يجدد حيويتها ويمنحها مرونة وملمساً ناعماً وإشراقة صحية مع الاستخدام المنتظم.
+                            </p>
+                            <div class="price-tag my-3 pt-2 border-top d-flex align-items-baseline justify-content-between">
+                                <span class="text-muted small">السعر:</span>
+                                <span class="fs-4 fw-extrabold text-dark">1,120 <small class="fs-6 fw-normal">ج.م</small></span>
+                            </div>
+                            <button type="button" class="btn btn-outline-sage w-100 rounded-pill py-2 fw-bold order-btn" data-product="سيروم COSRX Advanced Snail الإشراقة (30 مل) - 1120 جنيه">
+                                اطلبي الآن <i class="bi bi-cart-plus ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="product-img-box position-relative bg-cream">
+                            <span class="badge bg-white text-dark shadow-sm position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">150 مل</span>
+                            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="كريم cosryx snail المرطب اليومي">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="small text-sage fw-semibold mb-1">الخطوة 3: ترطيب وحماية</div>
+                            <h3 class="h5 fw-bold text-dark mb-2">كريم COSRX Snail المرطب اليومي</h3>
+                            <p class="card-text text-muted small flex-grow-1">
+                                يحافظ على رطوبة البشرة طوال اليوم، يقوي حاجز البشرة ويحميها من الجفاف بتركيبة خفيفة سريعة الامتصاص.
+                            </p>
+                            <div class="price-tag my-3 pt-2 border-top d-flex align-items-baseline justify-content-between">
+                                <span class="text-muted small">السعر:</span>
+                                <span class="fs-4 fw-extrabold text-dark">890 <small class="fs-6 fw-normal">ج.م</small></span>
+                            </div>
+                            <button type="button" class="btn btn-outline-sage w-100 rounded-pill py-2 fw-bold order-btn" data-product="كريم COSRX Snail المرطب اليومي (150 مل) - 890 جنيه">
+                                اطلبي الآن <i class="bi bi-cart-plus ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Bundle -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card bundle-card h-100 border-2 border-sage shadow rounded-4 overflow-hidden position-relative">
+                        <div class="bundle-ribbon bg-sage text-white text-center py-1 small fw-bold">
+                            <i class="bi bi-fire ms-1"></i> الأكثر توفيراً • وفّري 360 جنيه
+                        </div>
+                        <div class="product-img-box position-relative bg-soft-blush">
+                            <span class="badge bg-dark text-white position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">3 قطع</span>
+                            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="باكدج العناية الكاملة">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="small text-blush-dark fw-bold mb-1">الروتين الكوري المتكامل</div>
+                            <h3 class="h5 fw-bold text-dark mb-2">باكدج العناية الكاملة</h3>
+                            <p class="card-text text-muted small flex-grow-1">
+                                تشمل (غسول + سيروم + كريم). مجموعة متكاملة بسعر أوفر للعميلة اللي عايزة روتين كامل متناسق لبشرتها.
+                            </p>
+                            <div class="price-tag my-3 pt-2 border-top">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <span class="text-muted small">بدلاً من:</span>
+                                    <span class="text-decoration-line-through text-muted small">2,860 ج.م</span>
+                                </div>
+                                <div class="d-flex align-items-baseline justify-content-between mt-1">
+                                    <span class="text-sage fw-bold small">سعر الباكدج:</span>
+                                    <span class="fs-4 fw-extrabold text-sage">2,500 <small class="fs-6 fw-normal">ج.م</small></span>
+                                </div>
+                            </div>
+                            <button type="button" class="btn btn-sage w-100 rounded-pill py-2 fw-bold shadow-sm order-btn" data-product="باكدج العناية الكاملة (غسول + سيروم + كريم) - 2500 جنيه بدل 2860">
+                                اطلبي الباكدج الآن <i class="bi bi-bag-check ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Korean Skincare / BeGlow -->
+    <section id="why-us" class="py-5 bg-cream">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-600 mx-auto mb-5">
+                <span class="text-sage fw-bold small">جودة وثقة</span>
+                <h2 class="fw-extrabold text-dark mt-1 mb-2">ليه تختاري منتجات BeGlow الكورية؟</h2>
+                <p class="text-muted">بنقدملك تجربة عناية بالبشرة مضمونة تجمع بين فعالية التركيبات الكورية وسهولة الاستخدام اليومي.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card bg-white p-4 rounded-4 shadow-sm h-100 text-center text-md-end">
+                        <div class="feature-icon bg-soft-sage text-sage rounded-4 d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="bi bi-shield-check fs-2"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-2">تركيبات لطيفة وأصلية 100%</h3>
+                        <p class="text-muted small mb-0 lh-lg">
+                            تركيبات كورية أصلية ومضمونة تركز على ترطيب وتقوية حاجز البشرة الطبيعي وتعمل على تحسين مظهر البشرة للأفضل بأمان تام.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card bg-white p-4 rounded-4 shadow-sm h-100 text-center text-md-end">
+                        <div class="feature-icon bg-soft-blush text-blush-dark rounded-4 d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="bi bi-magic fs-2"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-2">روتين بسيط ومفهوم</h3>
+                        <p class="text-muted small mb-0 lh-lg">
+                            3 خطوات واضحة ومحددة (غسول، سيروم، مرطب) تقدري تلتزمي بيها يومياً في دقائق معدودة من غير خطوات معقدة أو حيرة.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card bg-white p-4 rounded-4 shadow-sm h-100 text-center text-md-end">
+                        <div class="feature-icon bg-soft-sage text-sage rounded-4 d-inline-flex align-items-center justify-content-center mb-3">
+                            <i class="bi bi-truck fs-2"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-2">شحن لكل المحافظات ودفع مرن</h3>
+                        <p class="text-muted small mb-0 lh-lg">
+                            توصيل سريع لحد باب البيت في مختلف محافظات مصر، مع إمكانية الدفع كاش عند الاستلام أو عن طريق التحويل حسب راحتك.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simple How-to-use Banner -->
+            <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm mt-5 border border-light">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-4 text-center text-lg-end">
+                        <span class="badge bg-soft-sage text-sage rounded-pill px-3 py-2 mb-2">دليل الاستخدام السريع</span>
+                        <h3 class="h4 fw-bold text-dark mb-2">إزاي تستخدمي الروتين؟</h3>
+                        <p class="text-muted small mb-0">يُستخدم صباحاً ومساءً للحصول على أفضل نتيجة خلال أسابيع قليلة.</p>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row g-3 text-center">
+                            <div class="col-4">
+                                <div class="step-box p-3 rounded-3 bg-cream h-100">
+                                    <span class="step-num bg-sage text-white rounded-circle d-inline-block mb-2">1</span>
+                                    <div class="fw-bold small text-dark">الغسول</div>
+                                    <div class="text-muted" style="font-size: 0.78rem;">على بشرة مبللة ثم يُشطف</div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-box p-3 rounded-3 bg-cream h-100">
+                                    <span class="step-num bg-sage text-white rounded-circle d-inline-block mb-2">2</span>
+                                    <div class="fw-bold small text-dark">السيروم</div>
+                                    <div class="text-muted" style="font-size: 0.78rem;">قطرات بسيطة مع طبطبة</div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-box p-3 rounded-3 bg-cream h-100">
+                                    <span class="step-num bg-sage text-white rounded-circle d-inline-block mb-2">3</span>
+                                    <div class="fw-bold small text-dark">الكريم المرطب</div>
+                                    <div class="text-muted" style="font-size: 0.78rem;">لحبس الترطيب طوال اليوم</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5 bg-white">
+        <div class="container py-lg-3">
+            <div class="text-center max-w-600 mx-auto mb-5">
+                <span class="text-sage fw-bold small">إجابات تهمك</span>
+                <h2 class="fw-extrabold text-dark mt-1 mb-2">الأسئلة الشائعة</h2>
+                <p class="text-muted">كل اللي محتاجة تعرفيه عن المنتجات، الشحن، وطريقة الطلب.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-flush custom-accordion" id="faqAccordion">
+                        <div class="accordion-item border rounded-4 mb-3 overflow-hidden shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold text-dark bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                                    هل المنتجات كورية أصلية 100%؟
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted small lh-lg">
+                                    نعم، جميع منتجات BeGlow من علامة COSRX الكورية أصلية ومستوردة 100% ومغلفة بختم الجودة الأصلي لضمان أفضل نتيجة وأمان كامل لبشرتك.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border rounded-4 mb-3 overflow-hidden shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    المنتجات مناسبة لأي نوع بشرة؟
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted small lh-lg">
+                                    سيروم وكريم الحلزون (Snail) مناسبين لجميع أنواع البشرة (الجافة، العادية، المختلطة، والحساسة) لترطيب وتقوية حاجز البشرة. أما غسول Salicylic Acid فهو مثالي بشكل خاص للبشرة المختلطة والدهنية لتنظيف المسام وتنظيم الدهون.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border rounded-4 mb-3 overflow-hidden shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    ما هي مدة التوصيل وطرق الدفع المتاحة؟
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted small lh-lg">
+                                    نوفر شحن سريع لجميع محافظات مصر خلال 24 إلى 72 ساعة عمل. ويمكنك الدفع كاش عند استلام الأوردر ومعاينته، أو عن طريق التحويل المسبق حسب رغبتك.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Order Form Section -->
+    <section id="order-form" class="py-5 bg-cream">
+        <div class="container py-lg-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-7">
+                    <div class="card border-0 shadow-lg rounded-4 overflow-hidden" id="orderCard">
+                        <div class="card-header bg-sage text-white text-center py-4 border-0">
+                            <h2 class="h4 fw-extrabold mb-1">نموذج الطلب السريع</h2>
+                            <p class="small mb-0 opacity-90">سجّلي بياناتك في ثواني وهنتواصل معاكي لتأكيد الأوردر والشحن</p>
+                        </div>
+                        <div class="card-body p-4 p-md-5 bg-white">
+                            <form id="quickOrderForm" novalidate>
+                                <!-- Name -->
+                                <div class="mb-3">
+                                    <label for="customerName" class="form-label fw-bold text-dark small">
+                                        الاسم بالكامل <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-cream border-end-0 text-sage"><i class="bi bi-person"></i></span>
+                                        <input type="text" class="form-control form-control-lg bg-cream border-start-0 fs-6" id="customerName" placeholder="اكتبي اسمك هنا" required>
+                                        <div class="invalid-feedback">من فضلك اكتبي اسمك بالكامل.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Phone / WhatsApp -->
+                                <div class="mb-3">
+                                    <label for="customerPhone" class="form-label fw-bold text-dark small">
+                                        رقم التليفون / واتساب <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-cream border-end-0 text-sage"><i class="bi bi-whatsapp"></i></span>
+                                        <input type="tel" class="form-control form-control-lg bg-cream border-start-0 fs-6 text-end" id="customerPhone" placeholder="مثال: 01012345678" pattern="^01[0125][0-9]{8}$" required>
+                                        <div class="invalid-feedback">من فضلك أدخلي رقم موبايل مصري صحيح مكون من 11 رقم.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Select -->
+                                <div class="mb-3">
+                                    <label for="selectedProduct" class="form-label fw-bold text-dark small">
+                                        المنتج أو الباكدج المطلوب <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-cream border-end-0 text-sage"><i class="bi bi-bag-heart"></i></span>
+                                        <select class="form-select form-select-lg bg-cream border-start-0 fs-6" id="selectedProduct" required>
+                                            <option value="" selected disabled>-- اختاري المنتج أو الباكدج --</option>
+                                            <option value="باكدج العناية الكاملة (غسول + سيروم + كريم) - 2500 جنيه بدل 2860">⭐ باكدج العناية الكاملة (غسول + سيروم + كريم) — 2,500 جنيه (بدل 2,860)</option>
+                                            <option value="غسول COSRX Salicylic Acid (150 مل) - 850 جنيه">غسول COSRX Salicylic Acid للوجه (150 مل) — 850 جنيه</option>
+                                            <option value="سيروم COSRX Advanced Snail الإشراقة (30 مل) - 1120 جنيه">سيروم COSRX Advanced Snail الإشراقة (30 مل) — 1,120 جنيه</option>
+                                            <option value="كريم COSRX Snail المرطب اليومي (150 مل) - 890 جنيه">كريم COSRX Snail المرطب اليومي (150 مل) — 890 جنيه</option>
+                                        </select>
+                                        <div class="invalid-feedback">من فضلك اختاري المنتج أو الباكدج المطلوب.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Governorate / Address / Note -->
+                                <div class="mb-4">
+                                    <label for="customerAddress" class="form-label fw-bold text-dark small">
+                                        المحافظة والعنوان بالتفصيل / ملاحظة <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-cream border-end-0 text-sage align-items-start pt-3"><i class="bi bi-geo-alt"></i></span>
+                                        <textarea class="form-control bg-cream border-start-0 fs-6" id="customerAddress" rows="3" placeholder="اكتبي المحافظة، المنطقة، العنوان بالتفصيل (أو أي ملاحظة عن طريقة الدفع)" required></textarea>
+                                        <div class="invalid-feedback">من فضلك اكتبي المحافظة والعنوان للتوصيل.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <button type="submit" class="btn btn-sage btn-lg w-100 rounded-pill py-3 fw-bold shadow">
+                                    تأكيد الطلب الآن <i class="bi bi-check2-circle ms-1 fs-5 align-middle"></i>
+                                </button>
+
+                                <div class="text-center mt-3">
+                                    <small class="text-muted">
+                                        <i class="bi bi-lock-fill text-sage"></i> بياناتك آمنة تماماً وتُستخدم لتأكيد وتوصيل طلبك فقط
+                                    </small>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <span class="text-sage fs-4"><img src="Logo.jpeg" alt="BeGlow Logo" height="40"></span>
+                <span class="fw-bold fs-4">BeGlow</span>
+            </div>
+            <p class="small text-white-50 mb-3">منتجات عناية بالبشرة كورية أصلية 100% • شحن لجميع محافظات مصر</p>
+            <div class="border-top border-secondary pt-3 small text-white-50">
+                جميع الحقوق محفوظة &copy; <span id="currentYear"></span> BeGlow Skincare
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg text-center p-4">
+                <div class="modal-body">
+                    <div class="success-icon-circle bg-soft-sage text-sage mx-auto mb-3">
+                        <i class="bi bi-check-lg display-5"></i>
+                    </div>
+                    <h3 class="h4 fw-extrabold text-dark mb-2">تم استلام طلبك بنجاح!</h3>
+                    <p class="text-muted small mb-3">شكراً لثقتك في <strong>BeGlow</strong>، هنتواصل معاكي على الواتساب في أقرب وقت لتأكيد الأوردر.</p>
+                    <div id="orderSummaryBox" class="bg-cream p-3 rounded-3 text-end small mb-4 border"></div>
+                    <div class="d-grid gap-2">
+                       
+                        <button type="button" class="btn btn-outline-secondary rounded-pill py-2" data-bs-dismiss="modal">إغلاق</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
